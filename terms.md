@@ -1,6 +1,6 @@
 # Nookt terms of use
 
-Last updated: 17 November 2026
+Last updated: 28 November 2026
 
 These terms cover your use of the Nookt app. By using Nookt, you agree to them.
 
@@ -18,8 +18,8 @@ Nookt stores your documents, logins and notes on your phone, encrypted. There is
 
 ## Free trial and paid plans
 
-- New vaults get 30 days of full access for free.
-- After 30 days, your vault stays readable, searchable and exportable. Adding and editing need a paid plan.
+- New vaults get 14 days of full access for free. Vaults made before 28 November 2026 keep their 30 days.
+- After the free trial, your vault stays readable, searchable and exportable. Adding and editing need a paid plan.
 - **Lifetime** is a one-time payment for the app, including future features.
 - **Yearly** renews every year until you cancel it in Google Play. Cancelling stops the next renewal; you keep access until the paid year ends.
 - Google Play handles all payments, renewals and refunds under its own policies.
